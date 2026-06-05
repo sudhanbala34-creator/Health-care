@@ -76,6 +76,13 @@ ________________________________________
  Output
 •	synthetic_healthcare_data.csv (Generated dataset) 
 •	Graphs and charts for analysis 
+
+Visualisation 
+<img width="580" height="496" alt="image" src="https://github.com/user-attachments/assets/2ab6dc57-56bf-4860-a852-008f67b586d2" />
+<img width="392" height="411" alt="image" src="https://github.com/user-attachments/assets/c5adf397-c02b-4c19-9b7e-a0cab29e581c" />
+<img width="580" height="455" alt="image" src="https://github.com/user-attachments/assets/663e7977-94c9-41a4-958f-b5bb7e357202" />
+
+
 ________________________________________
 Conclusion
 This project demonstrates how synthetic data can be used to simulate real-world healthcare scenarios. It helps in understanding patient health trends, detecting risks early, and improving decision-making in healthcare systems.
@@ -85,4 +92,6 @@ Future Enhancements
 •	Real-time dashboard integration 
 •	Web-based visualization system 
 •	Integration with real healthcare APIs
+
+
 
